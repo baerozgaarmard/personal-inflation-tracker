@@ -26,7 +26,8 @@ DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 app = FastAPI(title="Personal Inflation Tracker")
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
+    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173",
+                   "http://localhost:5175", "http://127.0.0.1:5175"],
     allow_methods=["*"],
     allow_headers=["*"],
 )

@@ -22,6 +22,16 @@
 
 </div>
 
+### 🚀 Live demo
+
+**[personal-inflation-tracker-frontend.vercel.app](https://personal-inflation-tracker-frontend.vercel.app)** — the UI, hosted on Vercel. Receipt OCR and the CPI comparison run in the FastAPI backend, so the hosted UI loads but needs the backend running locally — clone the repo and follow **Run it** below.
+
+### 📸 Screenshots
+
+![Home — your real inflation rate](docs/screenshots/home.png)
+
+![Personal index vs CPI, Jan→Oct 2026 — your basket +9.28% vs official CPI +3.77%](docs/screenshots/compare.png)
+
 ---
 
 ### 👋 About
