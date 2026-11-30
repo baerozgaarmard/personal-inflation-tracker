@@ -1,0 +1,44 @@
+{
+  "sample": true,
+  "receipt_date": "2026-10-12",
+  "store": "FRESH MART (SAMPLE)",
+  "total": 22.6,
+  "items": [
+    {
+      "name": "MILK 1L",
+      "qty": 1,
+      "unit_price": 2.05,
+      "total_price": 2.05
+    },
+    {
+      "name": "BREAD 400G",
+      "qty": 2,
+      "unit_price": 1.3,
+      "total_price": 2.6
+    },
+    {
+      "name": "EGGS 12",
+      "qty": 1,
+      "unit_price": 3.35,
+      "total_price": 3.35
+    },
+    {
+      "name": "RICE BASMATI 1KG",
+      "qty": 1,
+      "unit_price": 5.1,
+      "total_price": 5.1
+    },
+    {
+      "name": "TOMATOES 1KG",
+      "qty": 1,
+      "unit_price": 2.3,
+      "total_price": 2.3
+    },
+    {
+      "name": "CHICKEN BREAST 1KG",
+      "qty": 1,
+      "unit_price": 7.2,
+      "total_price": 7.2
+    }
+  ]
+}
