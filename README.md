@@ -24,7 +24,7 @@
 
 ### 🚀 Live demo
 
-**[personal-inflation-tracker-frontend.vercel.app](https://personal-inflation-tracker-frontend.vercel.app)** — the UI, hosted on Vercel. Receipt OCR and the CPI comparison run in the FastAPI backend, so the hosted UI loads but needs the backend running locally — clone the repo and follow **Run it** below.
+**[personal-inflation-tracker-frontend.vercel.app](https://personal-inflation-tracker-frontend.vercel.app)** — the UI, hosted on Vercel. Receipt OCR and the CPI comparison run in the FastAPI backend, so the hosted UI loads but needs the backend running locally — clone the repo and follow **Run it** below. Want the whole app live, not just the UI? The backend is a plain FastAPI app — deploy it as a web service on Railway or Render with the same commands in **Run it** (Vercel's serverless functions can't run it).
 
 ### 📸 Screenshots
 
